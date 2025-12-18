@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Daily Standup",
+    "date": "2025-12-18",
+    "startTime": "00:00",
+    "endTime": "01:30",
+    "color": "#f6be23"
+  },
+  {
+    "id": 2,
+    "title": "Weekly Catchup",
+    "date": "2025-12-18",
+    "startTime": "4:30",
+    "endTime": "7:30",
+    "color": "#f6501e"
+  },
+  {
+    "id": 3,
+    "title": "Team Meeting",
+    "date": "2025-12-20",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "color": "#4CAF50"
+  },
+  {
+    "id": 4,
+    "title": "Project Review",
+    "date": "2025-12-22",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "color": "#2196F3"
+  },
+  {
+    "id": 5,
+    "title": "Client Presentation",
+    "date": "2025-12-25",
+    "startTime": "09:00",
+    "endTime": "10:30",
+    "color": "#9C27B0"
+  },
+  {
+    "id": 6,
+    "title": "Code Review",
+    "date": "2025-12-20",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "color": "#FF9800"
+  },
+  {
+    "id": 7,
+    "title": "Sprint Planning",
+    "date": "2025-12-23",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "color": "#00BCD4"
+  },
+  {
+    "id": 8,
+    "title": "1-on-1 Meeting",
+    "date": "2025-12-19",
+    "startTime": "13:00",
+    "endTime": "14:00",
+    "color": "#E91E63"
+  },
+  {
+    "id": 9,
+    "title": "Lunch Break",
+    "date": "2025-12-18",
+    "startTime": "12:00",
+    "endTime": "13:00",
+    "color": "#8BC34A"
+  },
+  {
+    "id": 10,
+    "title": "Design Workshop",
+    "date": "2025-12-24",
+    "startTime": "10:00",
+    "endTime": "12:30",
+    "color": "#FF5722"
+  }
+]
